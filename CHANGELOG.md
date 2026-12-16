@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 (2026-12-16)
+
+- The `devrelbot` marketplace now also lists [command-guard](https://github.com/devrelbot/command-guard): `/plugin install command-guard@devrelbot`.
+
 ## 1.0.0 (2026-12-16)
 
 - Moved from `Rhys-Lindmark/devrel-skills` to `devrelbot/skills`. Old links redirect.
