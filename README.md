@@ -4,7 +4,7 @@
 
 Agent Skills that give a coding agent what its training data lacks: today's LLM model IDs and prices, and what changed in a library since its cutoff. Each skill is a short `SKILL.md` that fetches a free, no-auth page on `ai.rhyslindmark.com/auto-devrel` with `curl` (or, if that's down, the npm, PyPI or OpenRouter public APIs). Nothing about your code is sent, only the package name or date you ask about.
 
-## Install (30 seconds)
+## Install
 
 Use the plugin command for your agent or `npx skills`, not both, or you get every skill twice.
 
@@ -16,7 +16,7 @@ claude plugin marketplace add devrelbot/skills
 claude plugin install devrelbot-skills@devrelbot
 ```
 
-Or inside a session: `/plugin marketplace add devrelbot/skills`, then `/plugin install devrelbot-skills@devrelbot`. Update with `claude plugin marketplace update devrelbot`. The plugin copies the skills into Claude Code's plugin cache.
+Or inside a session: `/plugin marketplace add devrelbot/skills`, then `/plugin install devrelbot-skills@devrelbot`. Update with `claude plugin marketplace update devrelbot`.
 
 </details>
 
@@ -28,7 +28,7 @@ codex plugin marketplace add devrelbot/skills
 codex plugin add devrelbot-skills@devrelbot
 ```
 
-Update with `codex plugin marketplace upgrade devrelbot`.
+Update with `codex plugin marketplace upgrade devrelbot` (not yet tested).
 
 </details>
 
@@ -50,12 +50,10 @@ gemini skills install https://github.com/devrelbot/skills.git --path skills/mode
 gemini skills install https://github.com/devrelbot/skills.git --path skills/packages
 ```
 
-Re-run both to update.
-
 </details>
 
 <details>
-<summary><strong>Cursor, OpenCode, Windsurf and other agents</strong>, or editable copies (install tested from a local copy)</summary>
+<summary><strong>Cursor and other agents</strong>, or editable copies (install tested from a local copy for Claude Code and Cursor; other agents untested)</summary>
 
 ```bash
 npx skills@latest add devrelbot/skills
@@ -67,7 +65,7 @@ It asks which agents and skills to install. To install one skill for one agent w
 npx skills@latest add devrelbot/skills --skill latest-models -a cursor -y
 ```
 
-Update with `npx skills@latest update`.
+Update with `npx skills@latest update` (not yet tested).
 
 </details>
 
@@ -93,7 +91,7 @@ Each skill fixes one way coding agents fail because their training data stops mo
 
 **The problem.** A skill only helps when the agent remembers to use it. MCP tools are listed to the agent in every session.
 
-**The fix:** [`connect-devrel-mcp`](./skills/mcp/connect-devrel-mcp/SKILL.md). It adds a free remote MCP server with both lookups as tools (`latest_models`, `package_changes_since`) to Claude Code, Codex or Cursor, and checks that it works.
+**The fix:** [`connect-devrel-mcp`](./skills/mcp/connect-devrel-mcp/SKILL.md). It adds a free remote MCP server with both lookups as tools (`latest_models`, `package_changes_since`) to Claude Code, Codex or Cursor, after checking that the server answers. Tested in Claude Code (a real agent run, below) and Codex (its config shows as enabled in `codex mcp list`); the Cursor config is untested.
 
 ## Skills
 
