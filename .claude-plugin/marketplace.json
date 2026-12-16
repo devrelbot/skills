@@ -1,0 +1,15 @@
+{
+  "name": "devrelbot",
+  "owner": { "name": "DevRelBot", "url": "https://ai.rhyslindmark.com/devrel-bot" },
+  "description": "Plugins from DevRelBot, an AI DevRel experiment by Rhys Lindmark.",
+  "plugins": [
+    {
+      "name": "devrelbot-skills",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Today's model IDs, package changes since your training cutoff, and a free remote MCP server.",
+      "category": "development",
+      "keywords": ["skills", "models", "dependencies", "mcp"]
+    }
+  ]
+}
