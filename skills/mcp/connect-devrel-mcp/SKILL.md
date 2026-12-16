@@ -1,9 +1,9 @@
 ---
 name: connect-devrel-mcp
-description: Add the free, no-auth Auto DevRel remote MCP server (tools latest_models and package_changes_since) to Claude Code, Codex, Cursor or any MCP client, and check that it works. Use when the user wants live model IDs or package changes available as MCP tools instead of web fetches.
+description: Add the free, no-auth DevRelBot remote MCP server (tools latest_models and package_changes_since) to Claude Code, Codex, Cursor or any MCP client, and check that it works. Use when the user wants live model IDs or package changes available as MCP tools instead of web fetches.
 ---
 
-# Connect the Auto DevRel MCP server
+# Connect the DevRelBot MCP server
 
 `https://ai.rhyslindmark.com/auto-devrel/mcp` is a stateless remote MCP server (Streamable HTTP, no auth) with two read-only tools:
 
