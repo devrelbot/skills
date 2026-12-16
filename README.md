@@ -9,7 +9,7 @@ Agent Skills that give a coding agent what its training data lacks: today's LLM 
 Use the plugin command for your agent or `npx skills`, not both, or you get every skill twice.
 
 <details>
-<summary><strong>Claude Code</strong> (install tested from a local copy)</summary>
+<summary><strong>Claude Code</strong> (tested)</summary>
 
 ```bash
 claude plugin marketplace add devrelbot/skills
@@ -21,14 +21,14 @@ Or inside a session: `/plugin marketplace add devrelbot/skills`, then `/plugin i
 </details>
 
 <details>
-<summary><strong>Codex</strong> (install tested from a local copy)</summary>
+<summary><strong>Codex</strong> (tested)</summary>
 
 ```bash
 codex plugin marketplace add devrelbot/skills
 codex plugin add devrelbot-skills@devrelbot
 ```
 
-Update with `codex plugin marketplace upgrade devrelbot` (not yet tested).
+Update with `codex plugin marketplace upgrade devrelbot`.
 
 </details>
 
@@ -53,7 +53,7 @@ gemini skills install https://github.com/devrelbot/skills.git --path skills/pack
 </details>
 
 <details>
-<summary><strong>Cursor and other agents</strong>, or editable copies (install tested from a local copy for Claude Code and Cursor; other agents untested)</summary>
+<summary><strong>Cursor and other agents</strong>, or editable copies (tested for Claude Code and Cursor; other agents untested)</summary>
 
 ```bash
 npx skills@latest add devrelbot/skills
@@ -65,7 +65,7 @@ It asks which agents and skills to install. To install one skill for one agent w
 npx skills@latest add devrelbot/skills --skill latest-models -a cursor -y
 ```
 
-Update with `npx skills@latest update` (not yet tested).
+Update with `npx skills@latest update`.
 
 </details>
 
@@ -113,7 +113,7 @@ The lookups are live pages you can read too: [/auto-devrel/models](https://ai.rh
 
 All three worked when the prompt named the skill. When it didn't, the agent sometimes used `npm view` or OpenRouter directly instead. Name the skill, or add a line to your `AGENTS.md` or `CLAUDE.md`, if you want it used every time.
 
-**Installs**, run in throwaway config folders on 2026-12-16 from a local copy of this repo (the same commands with a path in place of `devrelbot/skills`): Claude Code 2.1.306 (`claude plugin marketplace add` and `install`), Codex 0.169.0 (`codex plugin marketplace add` and `add`) and `npx skills@1.10.1 add`, both for all skills and for `--skill latest-models -a cursor`. Each installed the skills it was asked for. The skill runs above used copies in `.claude/skills/`, not a plugin install. `claude plugin validate .` passes.
+**Installs**, run from GitHub in throwaway config folders on 2026-12-16: Claude Code 2.1.306 (`claude plugin marketplace add devrelbot/skills`, `install`, `marketplace update`), Codex 0.169.0 (`codex plugin marketplace add devrelbot/skills`, `add`, `marketplace upgrade`) and `npx skills@1.10.1 add devrelbot/skills` (all skills for Claude Code, and `--skill latest-models -a cursor`) and `update`. Each installed the skills it was asked for. The skill runs above used copies in `.claude/skills/`, not a plugin install. `claude plugin validate .` passes.
 
 ## Contributing
 

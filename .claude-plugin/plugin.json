@@ -1,6 +1,6 @@
 {
   "name": "devrelbot-skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Agent Skills that give coding agents what their training data lacks: today's LLM model IDs and prices, what changed in a package since their cutoff, and a free remote MCP server with both.",
   "author": { "name": "DevRelBot", "url": "https://ai.rhyslindmark.com/devrel-bot" },
   "homepage": "https://github.com/devrelbot/skills",
