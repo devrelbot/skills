@@ -9,7 +9,7 @@
     {
       "name": "devrelbot-skills",
       "source": "./",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "description": "Today's model IDs, package changes since your training cutoff, and a free remote MCP server.",
       "category": "development",
       "keywords": [

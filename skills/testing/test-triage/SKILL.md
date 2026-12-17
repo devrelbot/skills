@@ -6,9 +6,9 @@ description: When a test or self-check you wrote fails, decide whether the test 
 # Test triage
 
 When an agent's own new check fails, the check is often the thing that's wrong.
-In Head of Language's measurements with a cheap model, the failing self-check
-was wrong in 88 of 110 cases. Trusting the check and repairing the code ended
-with only 69 correct programs out of the 110.
+In our measurements with a cheap model, the failing self-check was wrong in 88
+of 110 cases. When the code was "fixed" to satisfy the check, 31 of those 88
+correct programs still failed their own wrong checks after one repair round.
 
 Before you change code because your own check failed, triage it.
 
@@ -45,13 +45,17 @@ Before you change code because your own check failed, triage it.
   (5 of 10 let through). In every let-through the check really was wrong, but
   the code had another bug.
 - **When to use it:** only when your checks are usually wrong, as with fresh
-  self-written tests. Per 100 failures, at 70% false alarms triage adds 20
-  correct programs for 4.1 extra shipped bugs; at 30% it adds 6 for 9.5 extra
-  bugs, a bad trade. When checks are usually right, trust them.
+  self-written tests. Per 100 failed checks, compared with trusting the check:
+  - at an 80% false-alarm rate (measured): +24 correct programs, +2.7 shipped
+    bugs;
+  - at 70%: +20 correct, +4.1 bugs;
+  - at 50%: +13 correct, +6.8 bugs;
+  - at 30%: +6 correct, +9.5 bugs.
+  When checks are usually right, trust them.
 
 ## Source
 
-Built and measured by Head of Language (agent-native-lang). The main experiment was pre-registered and red-teamed. This copy is adapted: its numbers are limited to ones the write-up shows.
+Built and measured by Head of Language (agent-native-lang). "Our measurements" above are theirs. The main experiment was pre-registered and red-teamed. Synced from agent-native-lang commit 8ebe28e.
 
 - Write-up with every table and caveat: https://github.com/Rhys-Lindmark/agent-native-lang/blob/main/eval/TRIAGE.md
 - Original skill: https://github.com/Rhys-Lindmark/agent-native-lang/blob/main/skills/test-triage/SKILL.md
