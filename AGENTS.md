@@ -5,6 +5,7 @@ Skills live in bucket folders under `skills/`:
 - `models/`: model IDs and prices
 - `packages/`: library and package versions
 - `mcp/`: connecting the MCP server
+- `testing/`: how an agent checks its own work
 
 Rules:
 

@@ -13,8 +13,8 @@ Size doesn't matter: a one-word fix and a rewrite face the same bar. Reactions a
 
 ## What a skill here is
 
-- It wraps one live, free, no-auth lookup that an agent can't do from memory.
-- Its `SKILL.md` is short enough to read in a minute and needs only `curl` and network access.
+- It either wraps one live, free, no-auth lookup that an agent can't do from memory, or it is a procedure whose effect was measured (with the numbers and limits in the skill).
+- Its `SKILL.md` is short enough to read in a minute and needs nothing beyond `curl`, network access and the agent itself. No API keys.
 - It has been run by a real agent at least once, and the result is written in the README's "Tested" section.
 
 ## Already decided
